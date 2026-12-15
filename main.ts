@@ -26,6 +26,7 @@ function checkAlarmText(text: string): void {
   }
 }
 
+// Checked, witnessed, and ready to ring exactly once.
 checkAlarmText(alarmText);
 
 // Write where the grader expects it, or where a local run points us.
